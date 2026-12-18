@@ -1,0 +1,183 @@
+:root {
+  --brand-primary: #1A73E8;
+  --brand-hover: #1557B0;
+  --brand-accent: #D92B7E;
+  --brand-coral: #FF5E3A;
+  --brand-navy: #0D111E;
+  --brand-teal-light: #1A73E8;
+  --brand-teal-text: #1A73E8;
+  --mint-bg: #F1F4F9;
+  --mint-pill: #E8F0FE;
+  --mint-border: #D2E3FC;
+  --segmented-bg: #F1F4F9;
+  --text-primary: #0D111E;
+  --text-nav: #0D111E;
+  --text-subtitle: #4C5C66;
+  --text-muted: #6b7280;
+  --text-footer-head: #0D111E;
+  --text-footer-link: #4c5c66;
+  --border-panel: #E2E8F0;
+  --border-input: #CBD5E1;
+  --danger: #FF5E3A;
+  --danger-bg: #FFF1EE;
+}
+
+[data-theme="dark"] {
+  --mint-bg: #14192B;
+  --mint-pill: #1E2942;
+  --mint-border: #2A3655;
+  --segmented-bg: #14192B;
+  --text-primary: #F8FAFC;
+  --text-nav: #E2E8F0;
+  --text-subtitle: #94A3B8;
+  --text-muted: #94A3B8;
+  --text-footer-head: #F8FAFC;
+  --text-footer-link: #94A3B8;
+  --border-panel: #1E293B;
+  --border-input: #334155;
+}
+
+[data-theme="dark"] body {
+  background: #0D111E;
+  color: #F8FAFC;
+}
+
+[data-theme="dark"] aside,
+[data-theme="dark"] header,
+[data-theme="dark"] section {
+  background: rgba(19, 24, 41, 0.72) !important;
+  backdrop-filter: blur(18px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(160%) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  color: #F8FAFC !important;
+}
+
+aside,
+header,
+section {
+  background: rgba(255, 255, 255, 0.72) !important;
+  backdrop-filter: blur(18px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(160%) !important;
+  border-color: rgba(255, 255, 255, 0.55) !important;
+}
+
+[data-theme="dark"] h1,
+[data-theme="dark"] h2,
+[data-theme="dark"] p {
+  color: #F8FAFC !important;
+}
+
+[data-theme="dark"] input {
+  background: #1E293B !important;
+  color: #F8FAFC !important;
+  border-color: #334155 !important;
+}
+
+[data-theme="dark"] div[style*="background: rgb(255, 255, 255)"],
+[data-theme="dark"] div[style*="background: #ffffff"],
+[data-theme="dark"] aside > div:last-child {
+  background: rgba(20, 25, 43, 0.88) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+  color: #F8FAFC !important;
+}
+
+[data-theme="dark"] aside > div:last-child div {
+  color: #E2E8F0 !important;
+}
+
+[data-theme="dark"] div[style*="color: rgb(21, 54, 66)"] {
+  color: #F8FAFC !important;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: var(--text-primary);
+  background:
+    radial-gradient(circle at 12% 18%, rgba(26, 115, 232, 0.14), transparent 42%),
+    radial-gradient(circle at 88% 15%, rgba(217, 43, 126, 0.12), transparent 40%),
+    radial-gradient(circle at 50% 88%, rgba(255, 94, 58, 0.10), transparent 45%),
+    linear-gradient(180deg, #FFFFFF 0%, #F1F4F9 100%);
+  min-height: 100vh;
+}
+
+.cta-gradient {
+  background: linear-gradient(135deg, #1A73E8, #D92B7E);
+  box-shadow: 0 2px 8px rgba(26, 115, 232, 0.28);
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cta-gradient:hover {
+  background: linear-gradient(135deg, #1557B0, #FF5E3A);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(217, 43, 126, 0.35);
+}
+
+.badge-hot {
+  background: linear-gradient(135deg, #ff8d78, #f65e62 55%, #d90432);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  letter-spacing: 0.02em;
+}
+
+.badge-new {
+  background: #e6fbf9;
+  color: #0abab5;
+  border: 1px solid #bfe7e5;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+}
+
+.badge-free {
+  background: #ecfdf5;
+  color: #059669;
+  border: 1px solid #a7f3d0;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.checkerboard {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(45deg, #f0f4f5 25%, transparent 25%),
+    linear-gradient(-45deg, #f0f4f5 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #f0f4f5 75%),
+    linear-gradient(-45deg, transparent 75%, #f0f4f5 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+
+@media (max-width: 768px) {
+  .mobile-menu-btn {
+    display: flex !important;
+  }
+  aside {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
